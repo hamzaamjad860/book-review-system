@@ -1,0 +1,16 @@
+{
+  "name": "book-review-system",
+  "version": "1.0.0",
+  "description": "This is a Book Review System by using Express.js and Node.js with Promise and Callback functions",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Hamza Amjad",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-session": "^1.18.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
