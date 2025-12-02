@@ -12,5 +12,14 @@
     "express": "^5.2.1",
     "express-session": "^1.18.2",
     "jsonwebtoken": "^9.0.2"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hamzaamjad860/book-review-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hamzaamjad860/book-review-system/issues"
+  },
+  "homepage": "https://github.com/hamzaamjad860/book-review-system#readme"
 }
